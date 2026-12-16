@@ -2,6 +2,11 @@
 
 An AI-powered React website builder with a Node.js/Express backend and a React/Vite frontend. Describe a website or interactive app in natural language, watch files plan and generate in real time, preview and edit the code live with Sandpack, iterate via chat revisions, and publish or export the project.
 
+## Live Demo
+
+- **Frontend (Vercel):** https://builder-ai-app-pink.vercel.app
+- **Backend API (Render):** https://builder-ai-server-4zz7.onrender.com
+
 ## Tech Stack
 
 - **Frontend (`client/`)**: React 19, Vite, Tailwind CSS v4, React Router, Axios, Sandpack (`@codesandbox/sandpack-react`), JSZip
